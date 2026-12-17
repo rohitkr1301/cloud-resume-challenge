@@ -38,8 +38,8 @@ CI/CD
 | Terraform infrastructure |Complete |
 | Remote Terraform state |Complete |
 | Python automated tests |In progress |
-| GitHub Actions CI |In progress |
-| Automated Azure deployment |In progress |
+| GitHub Actions CI | On Hold |
+| Automated Azure deployment |Planned |
 | DEV / PROD environments |Planned |
 | Terraform Cloudflare DNS |Planned |
 
