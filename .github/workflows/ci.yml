@@ -11,7 +11,7 @@ jobs:
             - name: Checkout
               uses: actions/checkout@v7.0.1
 
-            - name: check repo
+            - name: Check repo
               run: ls -la
             
             - name: Setup Python
